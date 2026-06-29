@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+langgraph_env3/
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# Generated files
+travel_plans/
